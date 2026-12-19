@@ -6,5 +6,5 @@
 
 Caption-free visual gag: an exhausted alarm clock that has tried everything versus an orange cat that has noticed nothing.
 
-Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) with PIL only, no network.
+Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) pre-rendered PNG (render.py) copied by stdlib-only main.py, no network.
 Entered at zero fee.
